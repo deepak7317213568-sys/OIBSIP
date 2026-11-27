@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #10172a, #243b55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.calculator-container {
+  width: 100%;
+  max-width: 390px;
+}
+
+.calculator {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.calculator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+h1 {
+  color: #172033;
+  font-size: 26px;
+}
+
+.calculator-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 14px;
+  background: #e8efff;
+  color: #315ee8;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+}
+
+.display {
+  min-height: 115px;
+  background: #f1f5f9;
+  border-radius: 15px;
+  padding: 18px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.previous-display {
+  min-height: 22px;
+  color: #64748b;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.current-display {
+  width: 100%;
+  color: #172033;
+  font-size: 34px;
+  font-weight: bold;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 11px;
+}
+
+.btn {
+  min-height: 62px;
+  border: none;
+  border-radius: 13px;
+  background: #f1f5f9;
+  color: #172033;
+  font-size: 21px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background: #dce6f5;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.94);
+}
+
+.utility {
+  background: #e8efff;
+  color: #315ee8;
+}
+
+.operator {
+  background: #e8efff;
+  color: #315ee8;
+}
+
+.equal {
+  grid-row: span 2;
+  background: #315ee8;
+  color: white;
+}
+
+.equal:hover {
+  background: #234bc5;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.footer-text {
+  color: #94a3b8;
+  text-align: center;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    padding: 18px;
+  }
+
+  .btn {
+    min-height: 55px;
+  }
+
+  .current-display {
+    font-size: 29px;
+  }
+}

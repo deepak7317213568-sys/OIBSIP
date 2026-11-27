@@ -1,0 +1,164 @@
+/* Basic Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main Container */
+.todo-container {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #24344d;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #777;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-section input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+}
+
+.input-section input:focus {
+  border-color: #4267b2;
+}
+
+.input-section button {
+  background: #4267b2;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  background: #2e4f91;
+}
+
+/* Task List */
+#taskList {
+  list-style: none;
+}
+
+#taskList li {
+  background: #f5f7fa;
+  padding: 13px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+#taskList li:hover {
+  background: #e9eef7;
+}
+
+.task-text {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+/* Completed Task */
+.completed .task-text {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* Task Buttons */
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.task-actions button {
+  border: none;
+  padding: 7px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.complete-btn {
+  background: #28a745;
+}
+
+.complete-btn:hover {
+  background: #1e7e34;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+.delete-btn:hover {
+  background: #b52a37;
+}
+
+/* Task Count */
+#taskCount {
+  color: #555;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .todo-container {
+    padding: 22px 16px;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+
+  .input-section button {
+    width: 100%;
+  }
+
+  #taskList li {
+    align-items: flex-start;
+  }
+}

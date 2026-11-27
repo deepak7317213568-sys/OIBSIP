@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h2>My Dashboard</h2>
+      <button id="logoutBtn">Logout</button>
+    </nav>
+
+    <main class="dashboard-container">
+      <div class="welcome-card">
+        <h1>Welcome, <span id="userName">User</span>!</h1>
+        <p>You have successfully logged in to your account.</p>
+      </div>
+
+      <div class="info-card">
+        <h2>Account Information</h2>
+
+        <p><strong>Name:</strong> <span id="name"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Status:</strong> <span class="status">Active</span></p>
+      </div>
+    </main>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>
